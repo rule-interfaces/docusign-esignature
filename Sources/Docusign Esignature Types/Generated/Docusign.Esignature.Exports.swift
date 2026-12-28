@@ -1,0 +1,3 @@
+@_exported public import Docusign_Esignature_Types_1
+@_exported public import Docusign_Esignature_Types_2
+@_exported public import Docusign_Esignature_Types_3

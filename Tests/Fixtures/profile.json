@@ -1,0 +1,1025 @@
+{
+  "namespace": "Docusign.Esignature",
+  "module": "Docusign Esignature",
+  "outer": "Docusign",
+  "corrections": {
+    "servers": [
+      {
+        "url": "https://{server}.docusign.net/restapi",
+        "x-name": "origin",
+        "variables": {
+          "server": {
+            "default": "www"
+          }
+        }
+      }
+    ],
+    "paths": {
+      "/v2.1": {
+        "x-place": "/resources"
+      },
+      "/v2.1/accounts": {
+        "x-place": "/accounts"
+      },
+      "/v2.1/accounts/{accountId}": {
+        "x-place": "/accounts/{accountId}"
+      },
+      "/v2.1/accounts/{accountId}/billing_charges": {
+        "x-place": "/accounts/{accountId}/billing_charges",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/billing_invoices": {
+        "x-place": "/accounts/{accountId}/billing_invoices",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/billing_invoices/{invoiceId}": {
+        "x-place": "/accounts/{accountId}/billing_invoices/{invoiceId}"
+      },
+      "/v2.1/accounts/{accountId}/billing_invoices_past_due": {
+        "x-place": "/accounts/{accountId}/billing_invoices_past_due"
+      },
+      "/v2.1/accounts/{accountId}/billing_payments": {
+        "x-place": "/accounts/{accountId}/billing_payments",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/billing_payments/{paymentId}": {
+        "x-place": "/accounts/{accountId}/billing_payments/{paymentId}"
+      },
+      "/v2.1/accounts/{accountId}/billing_plan": {
+        "x-place": "/accounts/{accountId}/billing_plan"
+      },
+      "/v2.1/accounts/{accountId}/billing_plan/credit_card": {
+        "x-place": "/accounts/{accountId}/billing_plan/credit_card"
+      },
+      "/v2.1/accounts/{accountId}/billing_plan/downgrade": {
+        "x-place": "/accounts/{accountId}/billing_plan/downgrade"
+      },
+      "/v2.1/accounts/{accountId}/billing_plan/purchased_envelopes": {
+        "x-place": "/accounts/{accountId}/billing_plan/purchased_envelopes"
+      },
+      "/v2.1/accounts/{accountId}/brands": {
+        "x-place": "/accounts/{accountId}/brands",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/brands/{brandId}": {
+        "x-place": "/accounts/{accountId}/brands/{brandId}"
+      },
+      "/v2.1/accounts/{accountId}/brands/{brandId}/file": {
+        "x-place": "/accounts/{accountId}/brands/{brandId}/file"
+      },
+      "/v2.1/accounts/{accountId}/brands/{brandId}/logos/{logoType}": {
+        "x-place": "/accounts/{accountId}/brands/{brandId}/logos/{logoType}"
+      },
+      "/v2.1/accounts/{accountId}/brands/{brandId}/resources": {
+        "x-place": "/accounts/{accountId}/brands/{brandId}/resources",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/brands/{brandId}/resources/{resourceContentType}": {
+        "x-place": "/accounts/{accountId}/brands/{brandId}/resources/{resourceContentType}"
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_batch": {
+        "x-place": "/accounts/{accountId}/bulk_send_batch",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}": {
+        "x-place": "/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}"
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/{bulkAction}": {
+        "x-place": "/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/{bulkAction}"
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/envelopes": {
+        "x-place": "/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/envelopes",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_lists": {
+        "x-place": "/accounts/{accountId}/bulk_send_lists",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_lists/{bulkSendListId}": {
+        "x-place": "/accounts/{accountId}/bulk_send_lists/{bulkSendListId}"
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_lists/{bulkSendListId}/send": {
+        "x-place": "/accounts/{accountId}/bulk_send_lists/{bulkSendListId}/send"
+      },
+      "/v2.1/accounts/{accountId}/bulk_send_lists/{bulkSendListId}/test": {
+        "x-place": "/accounts/{accountId}/bulk_send_lists/{bulkSendListId}/test"
+      },
+      "/v2.1/accounts/{accountId}/captive_recipients/{recipientPart}": {
+        "x-place": "/accounts/{accountId}/captive_recipients/{recipientPart}"
+      },
+      "/v2.1/accounts/{accountId}/chunked_uploads": {
+        "x-place": "/accounts/{accountId}/chunked_uploads"
+      },
+      "/v2.1/accounts/{accountId}/chunked_uploads/{chunkedUploadId}": {
+        "x-place": "/accounts/{accountId}/chunked_uploads/{chunkedUploadId}"
+      },
+      "/v2.1/accounts/{accountId}/chunked_uploads/{chunkedUploadId}/{chunkedUploadPartSeq}": {
+        "x-place": "/accounts/{accountId}/chunked_uploads/{chunkedUploadId}/{chunkedUploadPartSeq}"
+      },
+      "/v2.1/accounts/{accountId}/connect": {
+        "x-place": "/accounts/{accountId}/connect",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/connect/{connectId}": {
+        "x-place": "/accounts/{accountId}/connect/{connectId}"
+      },
+      "/v2.1/accounts/{accountId}/connect/{connectId}/all/users": {
+        "x-place": "/accounts/{accountId}/connect/{connectId}/all/users",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/connect/{connectId}/users": {
+        "x-place": "/accounts/{accountId}/connect/{connectId}/users",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/connect/envelopes/{envelopeId}/retry_queue": {
+        "x-place": "/accounts/{accountId}/connect/envelopes/{envelopeId}/retry_queue"
+      },
+      "/v2.1/accounts/{accountId}/connect/envelopes/publish/historical": {
+        "x-place": "/accounts/{accountId}/connect/envelopes/publish/historical"
+      },
+      "/v2.1/accounts/{accountId}/connect/envelopes/retry_queue": {
+        "x-place": "/accounts/{accountId}/connect/envelopes/retry_queue"
+      },
+      "/v2.1/accounts/{accountId}/connect/failures": {
+        "x-place": "/accounts/{accountId}/connect/failures"
+      },
+      "/v2.1/accounts/{accountId}/connect/failures/{failureId}": {
+        "x-place": "/accounts/{accountId}/connect/failures/{failureId}"
+      },
+      "/v2.1/accounts/{accountId}/connect/logs": {
+        "x-place": "/accounts/{accountId}/connect/logs"
+      },
+      "/v2.1/accounts/{accountId}/connect/logs/{logId}": {
+        "x-place": "/accounts/{accountId}/connect/logs/{logId}"
+      },
+      "/v2.1/accounts/{accountId}/connect/oauth": {
+        "x-place": "/accounts/{accountId}/connect/oauth"
+      },
+      "/v2.1/accounts/{accountId}/connect/secret": {
+        "x-place": "/accounts/{accountId}/connect/secret"
+      },
+      "/v2.1/accounts/{accountId}/connect/secret/{keyId}": {
+        "x-place": "/accounts/{accountId}/connect/secret/{keyId}"
+      },
+      "/v2.1/accounts/{accountId}/consumer_disclosure": {
+        "x-place": "/accounts/{accountId}/consumer_disclosure"
+      },
+      "/v2.1/accounts/{accountId}/consumer_disclosure/{langCode}": {
+        "x-place": "/accounts/{accountId}/consumer_disclosure/{langCode}"
+      },
+      "/v2.1/accounts/{accountId}/contacts": {
+        "x-place": "/accounts/{accountId}/contacts"
+      },
+      "/v2.1/accounts/{accountId}/contacts/{contactId}": {
+        "x-place": "/accounts/{accountId}/contacts/{contactId}"
+      },
+      "/v2.1/accounts/{accountId}/custom_fields": {
+        "x-place": "/accounts/{accountId}/custom_fields"
+      },
+      "/v2.1/accounts/{accountId}/custom_fields/{customFieldId}": {
+        "x-place": "/accounts/{accountId}/custom_fields/{customFieldId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes": {
+        "x-place": "/accounts/{accountId}/envelopes",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/attachments": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/attachments",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/attachments/{attachmentId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/attachments/{attachmentId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/audit_events": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/audit_events",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/comments/transcript": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/comments/transcript"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/custom_fields": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/custom_fields"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/docGenFormFields": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/docGenFormFields"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/fields": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/fields",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/html_definitions": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/html_definitions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}/page_image": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}/page_image"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}/tabs": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/responsive_html_preview": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/responsive_html_preview"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/tabs": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/templates": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/templates",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/templates/{templateId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/templates/{templateId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/email_settings": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/email_settings"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/form_data": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/form_data"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/html_definitions": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/html_definitions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/lock": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/lock"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/notification": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/notification"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/consumer_disclosure": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/consumer_disclosure"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/consumer_disclosure/{langCode}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/consumer_disclosure/{langCode}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/document_visibility": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/document_visibility",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/identity_proof_token": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/identity_proof_token"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/initials_image": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/initials_image"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/signature": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/signature"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/signature_image": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/signature_image"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/tabs": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/views/identity_manual_review": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/views/identity_manual_review"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/document_visibility": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/recipients/document_visibility"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/responsive_html_preview": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/responsive_html_preview"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/shares": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/shares",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/shares/{shareId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/shares/{shareId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/tabs_blob": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/tabs_blob"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/templates": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/templates",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/correct": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/correct"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/edit": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/edit"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/recipient": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/recipient"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/recipient_preview": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/recipient_preview"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/sender": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/sender"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/views/shared": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/views/shared"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/workflow"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/scheduledSending": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/workflow/scheduledSending"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}/delayedRouting": {
+        "x-place": "/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}/delayedRouting"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/shared": {
+        "x-place": "/accounts/{accountId}/envelopes/shared",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/status": {
+        "x-place": "/accounts/{accountId}/envelopes/status"
+      },
+      "/v2.1/accounts/{accountId}/envelopes/transfer_rules": {
+        "x-place": "/accounts/{accountId}/envelopes/transfer_rules",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/envelopes/transfer_rules/{envelopeTransferRuleId}": {
+        "x-place": "/accounts/{accountId}/envelopes/transfer_rules/{envelopeTransferRuleId}"
+      },
+      "/v2.1/accounts/{accountId}/favorite_templates": {
+        "x-place": "/accounts/{accountId}/favorite_templates",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/folders": {
+        "x-place": "/accounts/{accountId}/folders",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/folders/{folderId}": {
+        "x-place": "/accounts/{accountId}/folders/{folderId}"
+      },
+      "/v2.1/accounts/{accountId}/groups": {
+        "x-place": "/accounts/{accountId}/groups",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/groups/{groupId}/brands": {
+        "x-place": "/accounts/{accountId}/groups/{groupId}/brands",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/groups/{groupId}/users": {
+        "x-place": "/accounts/{accountId}/groups/{groupId}/users",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/identity_verification": {
+        "x-place": "/accounts/{accountId}/identity_verification",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/payment_gateway_accounts": {
+        "x-place": "/accounts/{accountId}/payment_gateway_accounts",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/permission_profiles": {
+        "x-place": "/accounts/{accountId}/permission_profiles",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/permission_profiles/{permissionProfileId}": {
+        "x-place": "/accounts/{accountId}/permission_profiles/{permissionProfileId}"
+      },
+      "/v2.1/accounts/{accountId}/powerforms": {
+        "x-place": "/accounts/{accountId}/powerforms",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/powerforms/{powerFormId}": {
+        "x-place": "/accounts/{accountId}/powerforms/{powerFormId}"
+      },
+      "/v2.1/accounts/{accountId}/powerforms/{powerFormId}/form_data": {
+        "x-place": "/accounts/{accountId}/powerforms/{powerFormId}/form_data",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/powerforms/senders": {
+        "x-place": "/accounts/{accountId}/powerforms/senders",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/seals": {
+        "x-place": "/accounts/{accountId}/seals",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/search_folders/{searchFolderId}": {
+        "x-place": "/accounts/{accountId}/search_folders/{searchFolderId}"
+      },
+      "/v2.1/accounts/{accountId}/settings": {
+        "x-place": "/accounts/{accountId}/settings"
+      },
+      "/v2.1/accounts/{accountId}/settings/bcc_email_archives": {
+        "x-place": "/accounts/{accountId}/settings/bcc_email_archives",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/settings/bcc_email_archives/{bccEmailArchiveId}": {
+        "x-place": "/accounts/{accountId}/settings/bcc_email_archives/{bccEmailArchiveId}"
+      },
+      "/v2.1/accounts/{accountId}/settings/enote_configuration": {
+        "x-place": "/accounts/{accountId}/settings/enote_configuration"
+      },
+      "/v2.1/accounts/{accountId}/settings/envelope_purge_configuration": {
+        "x-place": "/accounts/{accountId}/settings/envelope_purge_configuration"
+      },
+      "/v2.1/accounts/{accountId}/settings/notification_defaults": {
+        "x-place": "/accounts/{accountId}/settings/notification_defaults"
+      },
+      "/v2.1/accounts/{accountId}/settings/password_rules": {
+        "x-place": "/accounts/{accountId}/settings/password_rules"
+      },
+      "/v2.1/accounts/{accountId}/settings/tabs": {
+        "x-place": "/accounts/{accountId}/settings/tabs"
+      },
+      "/v2.1/accounts/{accountId}/shared_access": {
+        "x-place": "/accounts/{accountId}/shared_access",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/signatureProviders": {
+        "x-place": "/accounts/{accountId}/signatureProviders",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/signatures": {
+        "x-place": "/accounts/{accountId}/signatures",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/signatures/{signatureId}": {
+        "x-place": "/accounts/{accountId}/signatures/{signatureId}"
+      },
+      "/v2.1/accounts/{accountId}/signatures/{signatureId}/{imageType}": {
+        "x-place": "/accounts/{accountId}/signatures/{signatureId}/{imageType}"
+      },
+      "/v2.1/accounts/{accountId}/signing_groups": {
+        "x-place": "/accounts/{accountId}/signing_groups",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/signing_groups/{signingGroupId}": {
+        "x-place": "/accounts/{accountId}/signing_groups/{signingGroupId}"
+      },
+      "/v2.1/accounts/{accountId}/signing_groups/{signingGroupId}/users": {
+        "x-place": "/accounts/{accountId}/signing_groups/{signingGroupId}/users",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/supported_languages": {
+        "x-place": "/accounts/{accountId}/supported_languages",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/tab_definitions": {
+        "x-place": "/accounts/{accountId}/tab_definitions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/tab_definitions/{customTabId}": {
+        "x-place": "/accounts/{accountId}/tab_definitions/{customTabId}"
+      },
+      "/v2.1/accounts/{accountId}/templates": {
+        "x-place": "/accounts/{accountId}/templates",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/{templatePart}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/{templatePart}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/custom_fields": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/custom_fields"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/fields": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/fields",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/html_definitions": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/html_definitions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}/page_image": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}/page_image"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}/tabs": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/responsive_html_preview": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/responsive_html_preview"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/tabs": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/html_definitions": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/html_definitions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/lock": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/lock"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/notification": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/notification"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/recipients": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/recipients"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/document_visibility": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/document_visibility",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/tabs": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/tabs"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/recipients/document_visibility": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/recipients/document_visibility"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/responsive_html_preview": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/responsive_html_preview"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/views/edit": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/views/edit"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/views/recipient_preview": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/views/recipient_preview"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/workflow": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/workflow"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/workflow/scheduledSending": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/workflow/scheduledSending"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/workflow/steps": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/workflow/steps"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}"
+      },
+      "/v2.1/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}/delayedRouting": {
+        "x-place": "/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}/delayedRouting"
+      },
+      "/v2.1/accounts/{accountId}/templates/auto_match": {
+        "x-place": "/accounts/{accountId}/templates/auto_match"
+      },
+      "/v2.1/accounts/{accountId}/unsupported_file_types": {
+        "x-place": "/accounts/{accountId}/unsupported_file_types",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users": {
+        "x-place": "/accounts/{accountId}/users",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}": {
+        "x-place": "/accounts/{accountId}/users/{userId}"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/authorization": {
+        "x-place": "/accounts/{accountId}/users/{userId}/authorization"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/authorization/{authorizationId}": {
+        "x-place": "/accounts/{accountId}/users/{userId}/authorization/{authorizationId}"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/authorizations": {
+        "x-place": "/accounts/{accountId}/users/{userId}/authorizations",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/authorizations/agent": {
+        "x-place": "/accounts/{accountId}/users/{userId}/authorizations/agent",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/cloud_storage": {
+        "x-place": "/accounts/{accountId}/users/{userId}/cloud_storage",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}": {
+        "x-place": "/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}/folders": {
+        "x-place": "/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}/folders",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}/folders/{folderId}": {
+        "x-place": "/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}/folders/{folderId}"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/custom_settings": {
+        "x-place": "/accounts/{accountId}/users/{userId}/custom_settings",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/profile": {
+        "x-place": "/accounts/{accountId}/users/{userId}/profile"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/profile/image": {
+        "x-place": "/accounts/{accountId}/users/{userId}/profile/image"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/settings": {
+        "x-place": "/accounts/{accountId}/users/{userId}/settings"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/signatures": {
+        "x-place": "/accounts/{accountId}/users/{userId}/signatures",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/signatures/{signatureId}": {
+        "x-place": "/accounts/{accountId}/users/{userId}/signatures/{signatureId}"
+      },
+      "/v2.1/accounts/{accountId}/users/{userId}/signatures/{signatureId}/{imageType}": {
+        "x-place": "/accounts/{accountId}/users/{userId}/signatures/{signatureId}/{imageType}"
+      },
+      "/v2.1/accounts/{accountId}/views/console": {
+        "x-place": "/accounts/{accountId}/views/console"
+      },
+      "/v2.1/accounts/{accountId}/watermark": {
+        "x-place": "/accounts/{accountId}/watermark"
+      },
+      "/v2.1/accounts/{accountId}/watermark/preview": {
+        "x-place": "/accounts/{accountId}/watermark/preview"
+      },
+      "/v2.1/accounts/{accountId}/workspaces": {
+        "x-place": "/accounts/{accountId}/workspaces",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/{accountId}/workspaces/{workspaceId}": {
+        "x-place": "/accounts/{accountId}/workspaces/{workspaceId}"
+      },
+      "/v2.1/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}": {
+        "x-place": "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}"
+      },
+      "/v2.1/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files": {
+        "x-place": "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files"
+      },
+      "/v2.1/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}": {
+        "x-place": "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}"
+      },
+      "/v2.1/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}/pages": {
+        "x-place": "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}/pages",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/accounts/provisioning": {
+        "x-place": "/accounts/provisioning"
+      },
+      "/v2.1/billing_plans": {
+        "x-place": "/billing_plans",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/billing_plans/{billingPlanId}": {
+        "x-place": "/billing_plans/{billingPlanId}"
+      },
+      "/v2.1/current_user/notary": {
+        "x-place": "/current_user/notary"
+      },
+      "/v2.1/current_user/notary/journals": {
+        "x-place": "/current_user/notary/journals",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/current_user/notary/jurisdictions": {
+        "x-place": "/current_user/notary/jurisdictions",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/current_user/notary/jurisdictions/{jurisdictionId}": {
+        "x-place": "/current_user/notary/jurisdictions/{jurisdictionId}"
+      },
+      "/v2.1/current_user/password_rules": {
+        "x-place": "/current_user/password_rules"
+      },
+      "/v2.1/diagnostics/request_logs": {
+        "x-place": "/diagnostics/request_logs",
+        "get": {
+          "x-lists": true
+        }
+      },
+      "/v2.1/diagnostics/request_logs/{requestLogId}": {
+        "x-place": "/diagnostics/request_logs/{requestLogId}"
+      },
+      "/v2.1/diagnostics/settings": {
+        "x-place": "/diagnostics/settings"
+      }
+    }
+  },
+  "steps": {
+    "/accounts/{accountId}": "account",
+    "/accounts/{accountId}/billing_invoices/{invoiceId}": "billingInvoice",
+    "/accounts/{accountId}/billing_payments/{paymentId}": "billingPayment",
+    "/accounts/{accountId}/brands/{brandId}": "brand",
+    "/accounts/{accountId}/brands/{brandId}/logos/{logoType}": "logo",
+    "/accounts/{accountId}/brands/{brandId}/resources/{resourceContentType}": "resource",
+    "/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}": "bulkSendBatch",
+    "/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/{bulkAction}": "bulkSendBatchAction",
+    "/accounts/{accountId}/bulk_send_lists/{bulkSendListId}": "bulkSendList",
+    "/accounts/{accountId}/captive_recipients/{recipientPart}": "captiveRecipient",
+    "/accounts/{accountId}/chunked_uploads/{chunkedUploadId}": "chunkedUpload",
+    "/accounts/{accountId}/chunked_uploads/{chunkedUploadId}/{chunkedUploadPartSeq}": "chunkedUploadPart",
+    "/accounts/{accountId}/connect/envelopes/{envelopeId}": "envelope",
+    "/accounts/{accountId}/connect/failures/{failureId}": "failure",
+    "/accounts/{accountId}/connect/logs/{logId}": "log",
+    "/accounts/{accountId}/connect/secret/{keyId}": "secret",
+    "/accounts/{accountId}/connect/{connectId}": "connectConfiguration",
+    "/accounts/{accountId}/consumer_disclosure/{langCode}": "consumerDisclosure",
+    "/accounts/{accountId}/contacts/{contactId}": "contact",
+    "/accounts/{accountId}/custom_fields/{customFieldId}": "customField",
+    "/accounts/{accountId}/envelopes/transfer_rules/{envelopeTransferRuleId}": "transferRule",
+    "/accounts/{accountId}/envelopes/{envelopeId}": "envelope",
+    "/accounts/{accountId}/envelopes/{envelopeId}/attachments/{attachmentId}": "attachment",
+    "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}": "document",
+    "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}": "page",
+    "/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/templates/{templateId}": "template",
+    "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}": "recipient",
+    "/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/consumer_disclosure/{langCode}": "consumerDisclosure",
+    "/accounts/{accountId}/envelopes/{envelopeId}/shares/{shareId}": "share",
+    "/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}": "step",
+    "/accounts/{accountId}/folders/{folderId}": "folder",
+    "/accounts/{accountId}/groups/{groupId}": "group",
+    "/accounts/{accountId}/permission_profiles/{permissionProfileId}": "permissionProfile",
+    "/accounts/{accountId}/powerforms/{powerFormId}": "powerform",
+    "/accounts/{accountId}/search_folders/{searchFolderId}": "searchFolder",
+    "/accounts/{accountId}/settings/bcc_email_archives/{bccEmailArchiveId}": "bccEmailArchive",
+    "/accounts/{accountId}/signatures/{signatureId}": "signature",
+    "/accounts/{accountId}/signatures/{signatureId}/{imageType}": "signatureImage",
+    "/accounts/{accountId}/signing_groups/{signingGroupId}": "signingGroup",
+    "/accounts/{accountId}/tab_definitions/{customTabId}": "tabDefinition",
+    "/accounts/{accountId}/templates/{templateId}": "template",
+    "/accounts/{accountId}/templates/{templateId}/documents/{documentId}": "document",
+    "/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}": "page",
+    "/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}": "recipient",
+    "/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}": "step",
+    "/accounts/{accountId}/templates/{templateId}/{templatePart}": "templatePart",
+    "/accounts/{accountId}/users/{userId}": "user",
+    "/accounts/{accountId}/users/{userId}/authorization/{authorizationId}": "authorization",
+    "/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}": "cloudStorage",
+    "/accounts/{accountId}/users/{userId}/cloud_storage/{serviceId}/folders/{folderId}": "folder",
+    "/accounts/{accountId}/users/{userId}/signatures/{signatureId}": "signature",
+    "/accounts/{accountId}/users/{userId}/signatures/{signatureId}/{imageType}": "signatureImage",
+    "/accounts/{accountId}/workspaces/{workspaceId}": "workspace",
+    "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}": "folder",
+    "/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}": "file",
+    "/billing_plans/{billingPlanId}": "billingPlan",
+    "/current_user/notary/jurisdictions/{jurisdictionId}": "jurisdiction",
+    "/diagnostics/request_logs/{requestLogId}": "requestLog"
+  },
+  "operations": {
+    "PUT /v2.1/accounts/{accountId}/billing_plan": "update",
+    "PUT /v2.1/accounts/{accountId}/billing_plan/downgrade": "update",
+    "PUT /v2.1/accounts/{accountId}/billing_plan/purchased_envelopes": "update",
+    "PUT /v2.1/accounts/{accountId}/brands/{brandId}": "update",
+    "PUT /v2.1/accounts/{accountId}/brands/{brandId}/logos/{logoType}": "update",
+    "PUT /v2.1/accounts/{accountId}/brands/{brandId}/resources/{resourceContentType}": "update",
+    "PUT /v2.1/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}": "update",
+    "PUT /v2.1/accounts/{accountId}/bulk_send_batch/{bulkSendBatchId}/{bulkAction}": "update",
+    "PUT /v2.1/accounts/{accountId}/bulk_send_lists/{bulkSendListId}": "update",
+    "PUT /v2.1/accounts/{accountId}/chunked_uploads/{chunkedUploadId}": "update",
+    "PUT /v2.1/accounts/{accountId}/chunked_uploads/{chunkedUploadId}/{chunkedUploadPartSeq}": "update",
+    "PUT /v2.1/accounts/{accountId}/connect": "update",
+    "PUT /v2.1/accounts/{accountId}/connect/envelopes/retry_queue": "update",
+    "PUT /v2.1/accounts/{accountId}/connect/envelopes/{envelopeId}/retry_queue": "update",
+    "PUT /v2.1/accounts/{accountId}/connect/oauth": "update",
+    "PUT /v2.1/accounts/{accountId}/consumer_disclosure/{langCode}": "update",
+    "PUT /v2.1/accounts/{accountId}/contacts": "update",
+    "PUT /v2.1/accounts/{accountId}/custom_fields/{customFieldId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/status": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/transfer_rules": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/transfer_rules/{envelopeTransferRuleId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/attachments": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/attachments/{attachmentId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/custom_fields": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/docGenFormFields": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/fields": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/pages/{pageNumber}/page_image": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/documents/{documentId}/tabs": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/email_settings": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/lock": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/notification": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/document_visibility": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/document_visibility": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/initials_image": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/signature_image": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/recipients/{recipientId}/tabs": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/shares": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/shares/{shareId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/tabs_blob": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/scheduledSending": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}": "update",
+    "PUT /v2.1/accounts/{accountId}/envelopes/{envelopeId}/workflow/steps/{workflowStepId}/delayedRouting": "update",
+    "PUT /v2.1/accounts/{accountId}/favorite_templates": "update",
+    "PUT /v2.1/accounts/{accountId}/folders/{folderId}": "update",
+    "PUT /v2.1/accounts/{accountId}/groups": "update",
+    "PUT /v2.1/accounts/{accountId}/groups/{groupId}/brands": "update",
+    "PUT /v2.1/accounts/{accountId}/groups/{groupId}/users": "update",
+    "PUT /v2.1/accounts/{accountId}/permission_profiles/{permissionProfileId}": "update",
+    "PUT /v2.1/accounts/{accountId}/powerforms/{powerFormId}": "update",
+    "PUT /v2.1/accounts/{accountId}/settings": "update",
+    "PUT /v2.1/accounts/{accountId}/settings/enote_configuration": "update",
+    "PUT /v2.1/accounts/{accountId}/settings/envelope_purge_configuration": "update",
+    "PUT /v2.1/accounts/{accountId}/settings/notification_defaults": "update",
+    "PUT /v2.1/accounts/{accountId}/settings/password_rules": "update",
+    "PUT /v2.1/accounts/{accountId}/settings/tabs": "update",
+    "PUT /v2.1/accounts/{accountId}/shared_access": "update",
+    "PUT /v2.1/accounts/{accountId}/signatures": "update",
+    "PUT /v2.1/accounts/{accountId}/signatures/{signatureId}": "update",
+    "PUT /v2.1/accounts/{accountId}/signatures/{signatureId}/{imageType}": "update",
+    "PUT /v2.1/accounts/{accountId}/signing_groups": "update",
+    "PUT /v2.1/accounts/{accountId}/signing_groups/{signingGroupId}": "update",
+    "PUT /v2.1/accounts/{accountId}/signing_groups/{signingGroupId}/users": "update",
+    "PUT /v2.1/accounts/{accountId}/tab_definitions/{customTabId}": "update",
+    "PUT /v2.1/accounts/{accountId}/templates": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/auto_match": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/custom_fields": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/documents": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/fields": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/pages/{pageNumber}/page_image": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/documents/{documentId}/tabs": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/lock": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/notification": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/recipients": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/recipients/document_visibility": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/document_visibility": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/recipients/{recipientId}/tabs": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/workflow": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/workflow/scheduledSending": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/workflow/steps/{workflowStepId}/delayedRouting": "update",
+    "PUT /v2.1/accounts/{accountId}/templates/{templateId}/{templatePart}": "update",
+    "PUT /v2.1/accounts/{accountId}/users": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/authorization/{authorizationId}": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/custom_settings": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/profile": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/profile/image": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/settings": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/signatures": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/signatures/{signatureId}": "update",
+    "PUT /v2.1/accounts/{accountId}/users/{userId}/signatures/{signatureId}/{imageType}": "update",
+    "PUT /v2.1/accounts/{accountId}/watermark": "update",
+    "PUT /v2.1/accounts/{accountId}/watermark/preview": "update",
+    "PUT /v2.1/accounts/{accountId}/workspaces/{workspaceId}": "update",
+    "PUT /v2.1/accounts/{accountId}/workspaces/{workspaceId}/folders/{folderId}/files/{fileId}": "update",
+    "PUT /v2.1/current_user/notary": "update",
+    "PUT /v2.1/current_user/notary/jurisdictions/{jurisdictionId}": "update",
+    "PUT /v2.1/diagnostics/settings": "update"
+  },
+  "types": {
+    "downgradRequestBillingInfoResponse": "DowngradeRequestBillingInfoResponse",
+    "folderItem_v2": "FolderItem"
+  }
+}
