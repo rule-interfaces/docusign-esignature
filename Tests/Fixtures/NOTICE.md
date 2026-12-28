@@ -8,8 +8,8 @@ It is licensed under the MIT License, the text of which is in `LICENSE`, unchang
 
 ## Corrections
 
-The generator reads the description with the corrections of `profile.json`. Docusign's SDKs are generated from the
-same file, so no correction changes what a call sends or reads.
+The generator reads the description with the corrections of `profile.json`. No correction changes what a call sends
+or reads. The description was not compared with the code of Docusign's SDKs or server.
 
 | Correction | Reason |
 |---|---|
