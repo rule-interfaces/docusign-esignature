@@ -1,10 +1,10 @@
 # Notice
 
-`openapi.json` in this folder is Docusign's description of its eSignature REST API, copied from
-`esignature.rest.swagger-v2.1.json` of https://github.com/docusign/OpenAPI-Specifications at commit
-`22a381c4e956b7cd18fb61a98590e859225df717` (committed 24 June 2026), which was the newest version of the file
-on 28 December 2026. It was copied on that day and was not changed: it is byte-identical to the file at that commit.
-It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged from the repository.
+`openapi.json` in this folder is Docusign's description of its eSignature REST API, copied unchanged from
+`esignature.rest.swagger-v2.1.json` on `master` of https://github.com/docusign/OpenAPI-Specifications. The weekly update (`.github/workflows/update.yml`) copies it again, from the address
+in `source.json`, so the history of the file says when its copy was made.
+It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged from the repository;
+the update stops when that text changes.
 
 ## Corrections
 
