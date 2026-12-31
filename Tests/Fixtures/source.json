@@ -1,0 +1,11 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/docusign/OpenAPI-Specifications/master/esignature.rest.swagger-v2.1.json",
+    "file": "Tests/Fixtures/openapi.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/docusign/OpenAPI-Specifications/master/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]
