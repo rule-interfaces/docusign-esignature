@@ -40,13 +40,11 @@ extension Docusign.Esignature.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
         do throws(JSON.Error) {
-            try Docusign.Esignature.ErrorDetails.coder.serialize(Docusign.Esignature.ErrorDetails(errorCode: code, message: reason), into: &text)
+            buffer.content = try Docusign.Esignature.ErrorDetails.coder.serialize(Docusign.Esignature.ErrorDetails(errorCode: code, message: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
     }
 }
 
