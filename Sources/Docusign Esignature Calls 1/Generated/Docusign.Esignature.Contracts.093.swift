@@ -1,5 +1,6 @@
-public import Docusign_Esignature_Contracts_3
+import Docusign_Esignature_Contracts_3
 public import Docusign_Esignature_Types
+public import Docusign_Esignature_Types_1
 public import Docusign_Esignature_Types_2
 public import Docusign_Esignature_Types_3
 
@@ -57,16 +58,35 @@ extension Docusign.Esignature.Path.Account.Users {
     }
 
     public func update(
-        _ query: DocusignEsignatureContracts3.Accounts.Users.Request.UpdateAccountIdQuery2,
-        _ request: DocusignEsignatureContracts3.Accounts.Users.Request.UpdateAccountIdQuery
+        allowAllLanguages: String? = nil,
+        endPosition: String? = nil,
+        nextUri: String? = nil,
+        previousUri: String? = nil,
+        resultSetSize: String? = nil,
+        startPosition: String? = nil,
+        totalSetSize: String? = nil,
+        users: [Docusign.Esignature.UserInformation]? = nil
     ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.UserInformationList {
-        try await self.contract.accounts.users.update(accountId: self.accountId, query, request)
+        try await self.contract.accounts.users.update(
+            accountId: self.accountId,
+            DocusignEsignatureContracts3.Accounts.Users.Request.UpdateAccountIdQuery2(allowAllLanguages: allowAllLanguages),
+            DocusignEsignatureContracts3.Accounts.Users.Request.UpdateAccountIdQuery(
+                endPosition: endPosition,
+                nextUri: nextUri,
+                previousUri: previousUri,
+                resultSetSize: resultSetSize,
+                startPosition: startPosition,
+                totalSetSize: totalSetSize,
+                users: users
+            )
+        )
     }
 
-    public func delete(
-        _ query: DocusignEsignatureContracts3.Accounts.Users.Request.DeleteQuery,
-        _ request: DocusignEsignatureContracts3.Accounts.Users.Request.Delete
-    ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.UsersResponse {
-        try await self.contract.accounts.users.delete(accountId: self.accountId, query, request)
+    public func delete(delete: String? = nil, users: [Docusign.Esignature.UserInfo]? = nil) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.UsersResponse {
+        try await self.contract.accounts.users.delete(
+            accountId: self.accountId,
+            DocusignEsignatureContracts3.Accounts.Users.Request.DeleteQuery(delete: delete),
+            DocusignEsignatureContracts3.Accounts.Users.Request.Delete(users: users)
+        )
     }
 }

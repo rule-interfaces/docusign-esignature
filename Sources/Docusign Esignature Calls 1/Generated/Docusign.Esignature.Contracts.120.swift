@@ -1,4 +1,4 @@
-public import Docusign_Esignature_Contracts_1
+import Docusign_Esignature_Contracts_1
 public import Docusign_Esignature_Types
 public import Docusign_Esignature_Types_1
 
@@ -16,10 +16,31 @@ extension Docusign.Esignature.Path.Account {
 
 extension Docusign.Esignature.Path.Account.CustomField {
     public func update(
-        _ query: DocusignEsignatureContracts1.Accounts.CustomFields.Request.UpdateQuery,
-        _ request: DocusignEsignatureContracts1.Accounts.CustomFields.Request.Update
+        applyToTemplates: String? = nil,
+        customFieldType: String? = nil,
+        errorDetails: Docusign.Esignature.ErrorDetails? = nil,
+        fieldId: String? = nil,
+        listItems: [String]? = nil,
+        name: String? = nil,
+        required: String? = nil,
+        show: String? = nil,
+        value: String? = nil
     ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.AccountCustomFields {
-        try await self.contract.accounts.customFields.update(accountId: self.accountId, customFieldId: self.customFieldId, query, request)
+        try await self.contract.accounts.customFields.update(
+            accountId: self.accountId,
+            customFieldId: self.customFieldId,
+            DocusignEsignatureContracts1.Accounts.CustomFields.Request.UpdateQuery(applyToTemplates: applyToTemplates),
+            DocusignEsignatureContracts1.Accounts.CustomFields.Request.Update(
+                customFieldType: customFieldType,
+                errorDetails: errorDetails,
+                fieldId: fieldId,
+                listItems: listItems,
+                name: name,
+                required: required,
+                show: show,
+                value: value
+            )
+        )
     }
 
     public func delete(applyToTemplates: String? = nil) async throws(Docusign.Esignature.Failure) {

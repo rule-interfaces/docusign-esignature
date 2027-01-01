@@ -1,4 +1,4 @@
-public import Docusign_Esignature_Contracts_2
+import Docusign_Esignature_Contracts_2
 public import Docusign_Esignature_Types
 public import Docusign_Esignature_Types_1
 
@@ -22,10 +22,14 @@ extension Docusign.Esignature.Path.Account.Signatures {
     }
 
     public func create(
-        _ query: DocusignEsignatureContracts2.Accounts.Signatures.Request.CreateQuery,
-        _ request: DocusignEsignatureContracts2.Accounts.Signatures.Request.Create
+        decodeOnly: String? = nil,
+        accountSignatures: [Docusign.Esignature.AccountSignature]? = nil
     ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.AccountSignaturesInformation {
-        try await self.contract.accounts.signatures.create(accountId: self.accountId, query, request)
+        try await self.contract.accounts.signatures.create(
+            accountId: self.accountId,
+            DocusignEsignatureContracts2.Accounts.Signatures.Request.CreateQuery(decodeOnly: decodeOnly),
+            DocusignEsignatureContracts2.Accounts.Signatures.Request.Create(accountSignatures: accountSignatures)
+        )
     }
 
     public func update(accountSignatures: [Docusign.Esignature.AccountSignature]? = nil) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.AccountSignaturesInformation {

@@ -1,0 +1,237 @@
+import Docusign_Esignature_Contracts_1
+public import Docusign_Esignature_Types
+public import Docusign_Esignature_Types_1
+public import Docusign_Esignature_Types_2
+
+extension Docusign.Esignature.Path.Account {
+    public struct Envelope: Sendable {
+        package let contract: DocusignEsignatureContracts.API
+        package let accountId: String
+        package let envelopeId: String
+    }
+}
+
+extension Docusign.Esignature.Path.Account {
+    public func envelope(_ envelopeId: String) -> Docusign.Esignature.Path.Account.Envelope { .init(contract: contract, accountId: accountId, envelopeId: envelopeId) }
+}
+
+extension Docusign.Esignature.Path.Account.Envelope {
+    public func get(
+        advancedUpdate: String? = nil,
+        include: String? = nil,
+        includeAnchorTabLocations: String? = nil,
+        userId: String? = nil
+    ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.Envelope {
+        try await self.contract.accounts.envelopes.get(
+            accountId: self.accountId,
+            envelopeId: self.envelopeId,
+            DocusignEsignatureContracts1.Accounts.Envelopes.Request.GetQuery(advancedUpdate: advancedUpdate, include: include, includeAnchorTabLocations: includeAnchorTabLocations, userId: userId)
+        )
+    }
+
+    public func update(
+        advancedUpdate: String? = nil,
+        recycleOnVoid: String? = nil,
+        resendEnvelope: String? = nil,
+        accessControlListBase64: String? = nil,
+        allowComments: String? = nil,
+        allowMarkup: String? = nil,
+        allowReassign: String? = nil,
+        allowViewHistory: String? = nil,
+        anySigner: String? = nil,
+        asynchronous: String? = nil,
+        attachmentsUri: String? = nil,
+        authoritativeCopy: String? = nil,
+        authoritativeCopyDefault: String? = nil,
+        autoNavigation: String? = nil,
+        brandId: String? = nil,
+        brandLock: String? = nil,
+        burnDefaultTabData: String? = nil,
+        certificateUri: String? = nil,
+        completedDateTime: String? = nil,
+        copyRecipientData: String? = nil,
+        createdDateTime: String? = nil,
+        customFields: Docusign.Esignature.AccountCustomFields? = nil,
+        customFieldsUri: String? = nil,
+        declinedDateTime: String? = nil,
+        deletedDateTime: String? = nil,
+        deliveredDateTime: String? = nil,
+        disableResponsiveDocument: String? = nil,
+        documentBase64: String? = nil,
+        documentsCombinedUri: String? = nil,
+        documentsUri: String? = nil,
+        emailBlurb: String? = nil,
+        emailSettings: Docusign.Esignature.EmailSettings? = nil,
+        emailSubject: String? = nil,
+        enableWetSign: String? = nil,
+        enforceSignerVisibility: String? = nil,
+        envelopeAttachments: [Docusign.Esignature.Attachment]? = nil,
+        envelopeCustomMetadata: Docusign.Esignature.EnvelopeCustomMetadata? = nil,
+        envelopeDocuments: [Docusign.Esignature.EnvelopeDocument]? = nil,
+        envelopeId: String? = nil,
+        envelopeIdStamping: String? = nil,
+        envelopeLocation: String? = nil,
+        envelopeMetadata: Docusign.Esignature.EnvelopeMetadata? = nil,
+        envelopeUri: String? = nil,
+        expireAfter: String? = nil,
+        expireDateTime: String? = nil,
+        expireEnabled: String? = nil,
+        externalEnvelopeId: String? = nil,
+        folders: [Docusign.Esignature.Folder]? = nil,
+        hasComments: String? = nil,
+        hasFormDataChanged: String? = nil,
+        hasWavFile: String? = nil,
+        holder: String? = nil,
+        initialSentDateTime: String? = nil,
+        is21CfrPart11: String? = nil,
+        isDynamicEnvelope: String? = nil,
+        isSignatureProviderEnvelope: String? = nil,
+        isTicketRelatedEnvelope: String? = nil,
+        lastModifiedDateTime: String? = nil,
+        location: String? = nil,
+        lockInformation: Docusign.Esignature.EnvelopeLocks? = nil,
+        messageLock: String? = nil,
+        notification: Docusign.Esignature.Notification? = nil,
+        notificationUri: String? = nil,
+        powerForm: Docusign.Esignature.PowerForm? = nil,
+        purgeCompletedDate: String? = nil,
+        purgeRequestDate: String? = nil,
+        purgeState: String? = nil,
+        recipients: Docusign.Esignature.EnvelopeRecipients? = nil,
+        recipientsLock: String? = nil,
+        recipientsUri: String? = nil,
+        sender: Docusign.Esignature.UserInfo? = nil,
+        sentDateTime: String? = nil,
+        signerCanSignOnMobile: String? = nil,
+        signingLocation: String? = nil,
+        status: String? = nil,
+        statusChangedDateTime: String? = nil,
+        templatesUri: String? = nil,
+        transactionId: String? = nil,
+        useDisclosure: String? = nil,
+        uSigState: String? = nil,
+        voidedDateTime: String? = nil,
+        voidedReason: String? = nil,
+        workflow: Docusign.Esignature.Workflow? = nil
+    ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.EnvelopeUpdateSummary {
+        try await self.contract.accounts.envelopes.update(
+            accountId: self.accountId,
+            envelopeId: self.envelopeId,
+            DocusignEsignatureContracts1.Accounts.Envelopes.Request.UpdateQuery(advancedUpdate: advancedUpdate, recycleOnVoid: recycleOnVoid, resendEnvelope: resendEnvelope),
+            DocusignEsignatureContracts1.Accounts.Envelopes.Request.Update(
+                accessControlListBase64: accessControlListBase64,
+                allowComments: allowComments,
+                allowMarkup: allowMarkup,
+                allowReassign: allowReassign,
+                allowViewHistory: allowViewHistory,
+                anySigner: anySigner,
+                asynchronous: asynchronous,
+                attachmentsUri: attachmentsUri,
+                authoritativeCopy: authoritativeCopy,
+                authoritativeCopyDefault: authoritativeCopyDefault,
+                autoNavigation: autoNavigation,
+                brandId: brandId,
+                brandLock: brandLock,
+                burnDefaultTabData: burnDefaultTabData,
+                certificateUri: certificateUri,
+                completedDateTime: completedDateTime,
+                copyRecipientData: copyRecipientData,
+                createdDateTime: createdDateTime,
+                customFields: customFields,
+                customFieldsUri: customFieldsUri,
+                declinedDateTime: declinedDateTime,
+                deletedDateTime: deletedDateTime,
+                deliveredDateTime: deliveredDateTime,
+                disableResponsiveDocument: disableResponsiveDocument,
+                documentBase64: documentBase64,
+                documentsCombinedUri: documentsCombinedUri,
+                documentsUri: documentsUri,
+                emailBlurb: emailBlurb,
+                emailSettings: emailSettings,
+                emailSubject: emailSubject,
+                enableWetSign: enableWetSign,
+                enforceSignerVisibility: enforceSignerVisibility,
+                envelopeAttachments: envelopeAttachments,
+                envelopeCustomMetadata: envelopeCustomMetadata,
+                envelopeDocuments: envelopeDocuments,
+                envelopeId: envelopeId,
+                envelopeIdStamping: envelopeIdStamping,
+                envelopeLocation: envelopeLocation,
+                envelopeMetadata: envelopeMetadata,
+                envelopeUri: envelopeUri,
+                expireAfter: expireAfter,
+                expireDateTime: expireDateTime,
+                expireEnabled: expireEnabled,
+                externalEnvelopeId: externalEnvelopeId,
+                folders: folders,
+                hasComments: hasComments,
+                hasFormDataChanged: hasFormDataChanged,
+                hasWavFile: hasWavFile,
+                holder: holder,
+                initialSentDateTime: initialSentDateTime,
+                is21CfrPart11: is21CfrPart11,
+                isDynamicEnvelope: isDynamicEnvelope,
+                isSignatureProviderEnvelope: isSignatureProviderEnvelope,
+                isTicketRelatedEnvelope: isTicketRelatedEnvelope,
+                lastModifiedDateTime: lastModifiedDateTime,
+                location: location,
+                lockInformation: lockInformation,
+                messageLock: messageLock,
+                notification: notification,
+                notificationUri: notificationUri,
+                powerForm: powerForm,
+                purgeCompletedDate: purgeCompletedDate,
+                purgeRequestDate: purgeRequestDate,
+                purgeState: purgeState,
+                recipients: recipients,
+                recipientsLock: recipientsLock,
+                recipientsUri: recipientsUri,
+                sender: sender,
+                sentDateTime: sentDateTime,
+                signerCanSignOnMobile: signerCanSignOnMobile,
+                signingLocation: signingLocation,
+                status: status,
+                statusChangedDateTime: statusChangedDateTime,
+                templatesUri: templatesUri,
+                transactionId: transactionId,
+                useDisclosure: useDisclosure,
+                uSigState: uSigState,
+                voidedDateTime: voidedDateTime,
+                voidedReason: voidedReason,
+                workflow: workflow
+            )
+        )
+    }
+
+    public func responsiveHtmlPreview(
+        displayAnchorPrefix: String? = nil,
+        displayAnchors: [Docusign.Esignature.DocumentHtmlDisplayAnchor]? = nil,
+        displayOrder: String? = nil,
+        displayPageNumber: String? = nil,
+        documentGuid: String? = nil,
+        documentId: String? = nil,
+        headerLabel: String? = nil,
+        maxScreenWidth: String? = nil,
+        removeEmptyTags: String? = nil,
+        showMobileOptimizedToggle: String? = nil,
+        source: String? = nil
+    ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.DocumentHtmlDefinitions {
+        try await self.contract.accounts.envelopes.responsiveHtmlPreview(
+            accountId: self.accountId,
+            envelopeId: self.envelopeId,
+            DocusignEsignatureContracts1.Accounts.Envelopes.Request.ResponsiveHtmlPreview(
+                displayAnchorPrefix: displayAnchorPrefix,
+                displayAnchors: displayAnchors,
+                displayOrder: displayOrder,
+                displayPageNumber: displayPageNumber,
+                documentGuid: documentGuid,
+                documentId: documentId,
+                headerLabel: headerLabel,
+                maxScreenWidth: maxScreenWidth,
+                removeEmptyTags: removeEmptyTags,
+                showMobileOptimizedToggle: showMobileOptimizedToggle,
+                source: source
+            )
+        )
+    }
+}

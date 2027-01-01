@@ -29,7 +29,7 @@
         @Test
         func `the client sends a whole request to the account's address, with the access token`() async throws {
             let request = try await Self.sent { api in
-                _ = try await api.account("12345").envelope("abc").update(.init(), .init(emailSubject: "Please sign", status: "sent"))
+                _ = try await api.account("12345").envelope("abc").update(emailSubject: "Please sign", status: "sent")
             }
 
             #expect(request.method == .put)

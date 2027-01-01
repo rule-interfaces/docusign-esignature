@@ -1,5 +1,5 @@
+@_exported public import Byte
 @_exported public import Docusign_Esignature_Calls_1
-@_exported public import Docusign_Esignature_Calls_2
 @_exported public import Docusign_Esignature_Contracts_1
 @_exported public import Docusign_Esignature_Contracts_2
 @_exported public import Docusign_Esignature_Contracts_3

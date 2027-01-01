@@ -2,7 +2,6 @@ import Coder_Macros
 public import Docusign_Esignature_Contracts_1
 public import Docusign_Esignature_Contracts_2
 public import Docusign_Esignature_Contracts_3
-public import Docusign_Esignature_Types
 public import Docusign_Esignature_Types_1
 public import Docusign_Esignature_Types_2
 public import Docusign_Esignature_Types_3

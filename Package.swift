@@ -46,9 +46,12 @@ let package = Package(
         .target(
             name: "Docusign Esignature",
             dependencies: [
+                .target(name: "Docusign Esignature Types 1"),
+                .target(name: "Docusign Esignature Types 2"),
+                .target(name: "Docusign Esignature Types 3"),
+                .product(name: "Byte", package: "byte"),
                 .product(name: "Docusign", package: "docusign-publications"),
                 .target(name: "Docusign Esignature Calls 1"),
-                .target(name: "Docusign Esignature Calls 2"),
                 .target(name: "Docusign Esignature Contracts 1"),
                 .target(name: "Docusign Esignature Contracts 2"),
                 .target(name: "Docusign Esignature Contracts 3"),
@@ -85,20 +88,6 @@ let package = Package(
                 .product(name: "Interface", package: "interface"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
-            ]
-        ),
-        .target(
-            name: "Docusign Esignature Calls 2",
-            dependencies: [
-                .product(name: "Byte", package: "byte"),
-                .target(name: "Docusign Esignature Calls 1"),
-                .target(name: "Docusign Esignature Contracts 1"),
-                .target(name: "Docusign Esignature Contracts 2"),
-                .target(name: "Docusign Esignature Contracts 3"),
-                .target(name: "Docusign Esignature Types"),
-                .target(name: "Docusign Esignature Types 1"),
-                .target(name: "Docusign Esignature Types 2"),
-                .target(name: "Docusign Esignature Types 3"),
             ]
         ),
         .target(

@@ -17,6 +17,13 @@
                     do { Benchmark.consume(try Docusign.Esignature.Indirect<Swift.Int64>.coder.parse(&events)) } catch {}
                 }
             }
+            do {
+                let coder = Docusign.Esignature.Indirect<Swift.Int64>.coder
+                let value = Docusign.Esignature.Indirect<Swift.Int64>(1)
+                var buffer = Docusign.Esignature.Indirect<Swift.Int64>.Codec.Buffer()
+                buffer.reserveCapacity(64)
+                Self.record("Docusign.Esignature.Indirect.Codec.serialize(_:into:)", expected: 0) { do { Benchmark.consume(try coder.serialize(value, into: &buffer)) } catch {} }
+            }
         }
     }
 #endif

@@ -1,5 +1,6 @@
-public import Docusign_Esignature_Contracts_2
+import Docusign_Esignature_Contracts_2
 public import Docusign_Esignature_Types
+public import Docusign_Esignature_Types_1
 
 extension Docusign.Esignature.Path.Account {
     public struct SharedAccess: Sendable {
@@ -39,9 +40,33 @@ extension Docusign.Esignature.Path.Account.SharedAccess {
     }
 
     public func update(
-        _ query: DocusignEsignatureContracts2.Accounts.SharedAccess.Request.UpdateQuery,
-        _ request: DocusignEsignatureContracts2.Accounts.SharedAccess.Request.Update
+        itemType: String? = nil,
+        preserveExistingSharedAccess: String? = nil,
+        userIds: String? = nil,
+        accountId: String? = nil,
+        endPosition: String? = nil,
+        errorDetails: Docusign.Esignature.ErrorDetails? = nil,
+        nextUri: String? = nil,
+        previousUri: String? = nil,
+        resultSetSize: String? = nil,
+        sharedAccess: [Docusign.Esignature.MemberSharedItems]? = nil,
+        startPosition: String? = nil,
+        totalSetSize: String? = nil
     ) async throws(Docusign.Esignature.Failure) -> Docusign.Esignature.AccountSharedAccess {
-        try await self.contract.accounts.sharedAccess.update(accountId: self.accountId, query, request)
+        try await self.contract.accounts.sharedAccess.update(
+            accountId: self.accountId,
+            DocusignEsignatureContracts2.Accounts.SharedAccess.Request.UpdateQuery(itemType: itemType, preserveExistingSharedAccess: preserveExistingSharedAccess, userIds: userIds),
+            DocusignEsignatureContracts2.Accounts.SharedAccess.Request.Update(
+                accountId: accountId,
+                endPosition: endPosition,
+                errorDetails: errorDetails,
+                nextUri: nextUri,
+                previousUri: previousUri,
+                resultSetSize: resultSetSize,
+                sharedAccess: sharedAccess,
+                startPosition: startPosition,
+                totalSetSize: totalSetSize
+            )
+        )
     }
 }

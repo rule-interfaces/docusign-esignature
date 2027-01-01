@@ -1,5 +1,4 @@
 public import Docusign_Esignature_Contracts_1
-public import Docusign_Esignature_Types
 
 extension Docusign.Esignature.Path.Account.Envelopes {
     public struct Status: Sendable {
